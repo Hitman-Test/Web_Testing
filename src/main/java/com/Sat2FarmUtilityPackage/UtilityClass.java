@@ -18,13 +18,16 @@ public class UtilityClass {
   
   {
 	   
-  Date d = new Date();
-  DateFormat d1 = new SimpleDateFormat("mm-dd-yy & hh-mm-ss");
-  String date = d1.format(d);
+	  Date d = new Date();
+	  DateFormat d1 = new SimpleDateFormat("dd-MM-yyyy_HH-mm-ss");
+	  String date = d1.format(d);
   
   TakesScreenshot ts = (TakesScreenshot)driver;
   File sourceFile = ts.getScreenshotAs(OutputType.FILE);
-  File destFile = new File( "home//user//Downloads//Testing//Web Portal//Scrrenshot//" + name + date+".jp");
+  File destFile = new File( "\\home\\user\\Downloads\\Testing\\Web Portal\\Scrrenshot\\" + name + date+".jp");
+ // File destFile = new File( "\\home\\user\\eclipse-workspace\\Sat2Farm_Portal\\Screenshot_LoginPage\\" + name + date+".jp");
+  
+  // /home/user/Downloads/Testing/Web Portal/Scrrenshot
  // FileUtils.copyFile(sourceFile,destFile);
   FileHandler.copy(sourceFile, destFile);
   
