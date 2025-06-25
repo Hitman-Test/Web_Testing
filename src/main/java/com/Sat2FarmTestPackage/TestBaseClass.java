@@ -7,6 +7,7 @@ import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeMethod;
 
+import com.Sat2FarmPOMPackage.POMClass_LoginPage;
 import com.Sat2FarmUtilityPackage.UtilityClass;
 
 import io.github.bonigarcia.wdm.WebDriverManager;
@@ -36,8 +37,29 @@ public class TestBaseClass {
         driver.get("https://sat2farm.com/");
         System.out.println("Open Url");
         
-        UtilityClass.ScreenShotMethod(driver, "LOginPage");
-		System.out.println("Screenshot is generated");
+//        UtilityClass.ScreenShotMethod(driver, "LOginPage");
+//		System.out.println("Screenshot is generated");
+//		
+		// Apply the Login Activity
+		
+		POMClass_LoginPage loginPage = new POMClass_LoginPage(driver);
+			
+			
+	 loginPage.sendUsername();
+	  System.out.println("Username is entered");
+	  
+	  loginPage.sendPassword();
+	  System.out.println("Password is enterned");
+	  
+	  loginPage.ClickLoginBtn();
+	  System.out.println("Login button is hit");
+	  
+//	  UtilityClass.ScreenShotMethod(driver, "After Login ScreenShot");
+//	  System.out.println("Login Scrrenshot is taken");
+//	  
+	  
+	  
+	  
        
 	}
 		
@@ -54,6 +76,6 @@ public class TestBaseClass {
 		
 		
 		
-	
+		
 
 }
