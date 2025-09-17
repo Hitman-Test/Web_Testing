@@ -5,8 +5,8 @@
     <classes>
       <class name="com.Sat2FarmTestPackage.TestClass_Verify_Login_Functionality">
         <methods>
+          <include name="VerifyTheTitleName"/>
           <include name="tearDown"/>
-          <include name="Verify_The_MyFarmPage_Title"/>
           <include name="SetUP"/>
         </methods>
       </class> <!-- com.Sat2FarmTestPackage.TestClass_Verify_Login_Functionality -->
